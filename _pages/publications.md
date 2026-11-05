@@ -10,6 +10,12 @@ author_profile: true
 <ul>
   
   <li>
+    <strong>Operational Digital Twins in the Loop: Toward Symbiotic Intelligence for Industrial Systems><br/>
+    <em>IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMCA), 2026</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/tsmca.pdf" target="_blank">[PDF]</a>
+  </li>
+
+  <li>
     <strong>Event-Consistent Dual-Graph Mixture-of-Experts for Dynamic Flexible Job Shop Scheduling Under Multiple Disturbances</strong><br/>
     <em>IEEE Transactions on Industrial Informatics (TII), 2026</em>
     <a href="https://ZiqiWang0312.github.io/bio/files/tii.pdf" target="_blank">[PDF]</a>
