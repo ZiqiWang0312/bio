@@ -8,9 +8,9 @@ author_profile: true
 ## Journals (selected)
 
 <ul>
-  
+
   <li>
-    <strong>Operational Digital Twins in the Loop: Toward Symbiotic Intelligence for Industrial Systems><br/>
+    <strong>Operational Digital Twins in the Loop: Toward Symbiotic Intelligence for Industrial Systems</strong><br/>
     <em>IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMCA), 2026</em>
     <a href="https://ZiqiWang0312.github.io/bio/files/tsmca.pdf" target="_blank">[PDF]</a>
   </li>
