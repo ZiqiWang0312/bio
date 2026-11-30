@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 
-I am currently pursuing the Ph.D. degree with the School of Software Technology, Zhejiang University, China. Before that, I received the B.S. degree in Internet of Things in 2022 and the M.S. degree in Software Engineering in 2025, both from Beijing University of Technology, China. I received the Best Paper Award in 2024 ICAIS & ISAS [certificate](https://ZiqiWang0312.github.io/bio/files/ISAScer.pdf) and the Best Application Paper Award in the 21st IEEE ICNSC [certificate](https://ZiqiWang0312.github.io/bio/files/ICNSCcer.pdf).
+I am currently pursuing the Ph.D. degree with the School of Software Technology, Zhejiang University, China. Before that, I received the B.S. degree in Internet of Things in 2022 and the M.S. degree in Software Engineering in 2025, both from Beijing University of Technology, China. I received the Best Paper Award in 2024 ICAIS & ISAS [certificate](https://ZiqiWang0312.github.io/bio/files/ISAScer.pdf), the Best Application Paper Award in the 21st IEEE ICNSC [certificate](https://ZiqiWang0312.github.io/bio/files/ICNSCcer.pdf), and the Best Conference Paper Award in the 23rd IEEE ICNSC [certificate](https://ZiqiWang0312.github.io/bio/files/icnsc26best.png).
 
 My research interests mainly focus on multimodal data mining and deep learning, aiming to learn predictive, interpretable, and decision-supportive representations from complex heterogeneous data. My work is primarily driven by two application domains. The first lies in the **Industrial Internet and human–cyber–physical complex systems**, where I study multi-source industrial data modeling, edge–cloud collaborative computing, task scheduling, and intelligent optimization to enhance system perception, prediction, and collaborative decision-making. The second focuses on **medical biomarker discovery**, where I explore deep learning methods for integrating multimodal signals such as temporal, physiological, imaging, and behavioral data to support disease assessment, risk prediction, and clinical decision-making.
 
@@ -51,7 +51,7 @@ Top 100 Graduates of Beijing University of Technology
 <a href="https://ZiqiWang0312.github.io/bio/files/industry software.pdf" target="_blank">[certificate]</a> <br>
 2026 CAST Young Scientific and Technological Talent Development Program (Doctoral Special Program)
 <a href="https://ZiqiWang0312.github.io/bio/files/qingpei.png" target="_blank">[certificate]</a> <br>
-
+Grand Prize, 2026 Challenge Cup "Challenge-Based Competition" (National College Students' Entrepreneurship Plan Competition)
 
 Skill Certificate
 ======
