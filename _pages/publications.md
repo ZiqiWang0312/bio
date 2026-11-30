@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-## Journals (selected)
+## Journals 
 
 <ul>
 
@@ -140,7 +140,7 @@ author_profile: true
 
 </ul>
 
-## Conferences (selected)
+## Conferences 
 
 <ul>
   <li>
