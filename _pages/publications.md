@@ -362,6 +362,7 @@ author_profile: true
 
 
 ## Software Copyrights
+
 <li>
     <strong>Intelligent Data Cleaning Software for Industrial Internet of Things/People/Business Data (SmartClean) V1.0</strong><br/>
     <a href="https://ZiqiWang0312.github.io/bio/files/ruan1.pdf" target="_blank">[Certificate]</a>
