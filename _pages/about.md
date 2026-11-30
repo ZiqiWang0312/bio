@@ -49,6 +49,9 @@ Top 100 Graduates of Beijing University of Technology
 <a href="https://ZiqiWang0312.github.io/bio/files/industrycom.pdf" target="_blank">[certificate]</a> <br>
 2026年度“国产自主工业仿真软件”征集-优秀国产自主工业仿真软件
 <a href="https://ZiqiWang0312.github.io/bio/files/industry software.pdf" target="_blank">[certificate]</a> <br>
+2026 CAST Young Scientific and Technological Talent Development Program (Doctoral Special Program)
+<a href="https://ZiqiWang0312.github.io/bio/files/qingpei.png" target="_blank">[certificate]</a> <br>
+
 
 Skill Certificate
 ======
