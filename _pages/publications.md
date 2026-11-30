@@ -10,6 +10,19 @@ author_profile: true
 <ul>
 
   <li>
+    <strong>Latency-Optimized Computation Offloading for Cloud–Edge–Local Smart Manufacturing</strong><br/>
+    <em>IEEE Transactions on Cloud Computing (TCC), 2026</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/tcc.pdf" target="_blank">[PDF]</a>
+  </li>
+
+  <li>
+    <strong>Language-Conditioned 3D Target Tracking with Heterogeneous Onboard IoT Sensing</strong><br/>
+    <em>IEEE Internet of Things Journal (IOTJ), 2026</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/trackteller.pdf" target="_blank">[PDF]</a>
+  </li>
+
+
+  <li>
     <strong>Operational Digital Twins in the Loop: Toward Symbiotic Intelligence for Industrial Systems</strong><br/>
     <em>IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMCA), 2026</em>
     <a href="https://ZiqiWang0312.github.io/bio/files/tsmca.pdf" target="_blank">[PDF]</a>
@@ -316,4 +329,35 @@ author_profile: true
     <em>2025 China Automation Congress (CAC 2025)</em>
     <a href="https://ZiqiWang0312.github.io/bio/files/CAC2025.pdf" target="_blank">[PDF]</a>
   </li>
+
+  <li>
+    <strong>Adaptive Frequency Band Weighting Autoencoder for Anomaly Detection in Industrial Systems </strong><br/>
+    <em>2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC 2026)</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/smc261.pdf" target="_blank">[PDF]</a>
+  </li>
+
+  <li>
+    <strong>Hierarchical Patient-Adaptive Network for Facial Paralysis Biomarker Analysis </strong><br/>
+    <em>2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC 2026)</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/smc262.pdf" target="_blank">[PDF]</a>
+  </li>
+
+  <li>
+    <strong>Interpretable Auxiliary Diagnosis of Cranial Nerve via Clinically Guided Action-level Modeling </strong><br/>
+    <em>2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC 2026)</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/smc263.pdf" target="_blank">[PDF]</a>
+  </li>
+
+  <li>
+    <strong>Learning-Guided Evolutionary Scheduling for Multi-Hyperspectral Satellite Constellations </strong><br/>
+    <em>2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC 2026)</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/smc264.pdf" target="_blank">[PDF]</a>
+  </li>
+
+  <li>
+    <strong>Recognition-Aware Reinspection for Zero-Shot Object Navigation <span style="color:red;">(Best Paper Award)</span></strong><br/>
+    <em>2026 International Conference on Networking, Sensing and Control (ICNSC 2026)</em>
+    <a href="https://ZiqiWang0312.github.io/bio/files/icnsc26.pdf" target="_blank">[PDF]</a>
+  </li>
+
 </ul>
