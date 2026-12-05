@@ -358,6 +358,7 @@ author_profile: true
     <strong>Recognition-Aware Reinspection for Zero-Shot Object Navigation <span style="color:red;">(Best Paper Award)</span></strong><br/>
     <em>2026 International Conference on Networking, Sensing and Control (ICNSC 2026)</em>
     <a href="https://ZiqiWang0312.github.io/bio/files/icnsc26.pdf" target="_blank">[PDF]</a>
+    <a href="https://ZiqiWang0312.github.io/bio/files/RAR_ICNSC2026.pptx" target="_blank">Slides</a>
   </li>
 
 </ul>
